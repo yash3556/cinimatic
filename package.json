@@ -1,0 +1,27 @@
+{
+  "name": "cinematic-login-frontend",
+  "version": "1.0.0",
+  "description": "A cinematic login experience with animations and theme toggle",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "login",
+    "frontend",
+    "animation",
+    "gsap",
+    "css",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
